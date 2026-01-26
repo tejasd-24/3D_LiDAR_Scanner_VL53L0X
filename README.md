@@ -57,7 +57,7 @@ There’s no need to use serial monitors or connect cables to retrieve the data 
 
 ## Team Members
 
-- [Tejas Vijay Dahake](https://github.com/tejasd-24)  
+- [Tejas Dahake](https://github.com/tejasd-24)  
 - [Vaibhav Deora](https://github.com/Ramprashaddeora)  
 - Saagarika Ural S  
 - [Jayeshwar Pratap Singh Tanwar](https://github.com/Jpst01)
