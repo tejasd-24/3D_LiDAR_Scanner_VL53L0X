@@ -1,5 +1,8 @@
 # 3D Object Scanner using VL53L0X, ESP32, and Stepper Motors
 
+_Click the GIF to watch the full video._  
+[![3D LiDAR Scanner Prototype Demo](assets/3D_LiDAR_Scanner_Prototype_GitHub.gif)](https://youtu.be/zMkikPKn4us)
+
 This is a low-cost 3D object scanner built using an ESP32 microcontroller, time of flight (ToF) based VL53L0X distance sensor, and stepper motors. The idea is to scan a small object placed on a turntable and generate a file containing its 3D shape in the form of (x, y, z) coordinates.
 
 ## How It Works
